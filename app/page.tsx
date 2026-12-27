@@ -104,7 +104,7 @@ export default function InterviewCopilot() {
 
   return (
     <main className="min-h-screen bg-slate-950 text-slate-100 p-6 flex flex-col gap-6 max-w-4xl mx-auto">
-      <h1 className="text-2xl font-bold tracking-tight text-emerald-400">Job Helper</h1>
+      <h1 className="text-2xl font-bold tracking-tight text-emerald-400">TALENTPLUSE</h1>
 
       {/* Context Inputs */}
       <div className="grid grid-cols-2 gap-4">
