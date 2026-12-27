@@ -6,21 +6,30 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "tauri": "tauri"
   },
   "dependencies": {
-    "next": "16.4.6",
+    "@deepgram/sdk": "^5.20.0",
+    "@tailwindcss/postcss": "^4.3.5",
+    "@tauri-apps/api": "~2.12.0",
+    "@tauri-apps/plugin-global-shortcut": "^2.4.1",
+    "lucide-react": "^1.74.0",
+    "next": "^16.4.6",
+    "openai": "^7.65.0",
+    "postcss": "^8.5.34",
     "react": "19.3.0",
     "react-dom": "19.3.0"
   },
   "devDependencies": {
     "@tailwindcss/turbopack": "4.3.3",
+    "@tauri-apps/cli": "^2.13.0",
     "@types/node": "^20",
     "@types/react": "^19",
     "@types/react-dom": "^19",
     "eslint": "^9",
     "eslint-config-next": "16.4.6",
-    "tailwindcss": "4.3.3",
+    "tailwindcss": "^4.3.3",
     "typescript": "^5"
   }
 }

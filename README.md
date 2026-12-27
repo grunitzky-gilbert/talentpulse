@@ -178,6 +178,10 @@ Contributions are welcome! To propose a change:
 
 ## License
 
+<<<<<<< HEAD
 ## License
 Distributed under the MIT License. See [`LICENSE`](LICENSE) for more information.
 
+=======
+Distributed under the MIT License. See [`LICENSE`](LICENSE) for more information.
+>>>>>>> 6089899 (feat: add copilot API route, Tauri overlay, and docs)
