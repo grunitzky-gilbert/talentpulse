@@ -177,6 +177,4 @@ Contributions are welcome! To propose a change:
 3. Push to your branch (`git push origin feat/your-feature`) and open a Pull Request.
 
 ## License
-
-## License
 Distributed under the MIT License. See [`LICENSE`](LICENSE) for more information.
