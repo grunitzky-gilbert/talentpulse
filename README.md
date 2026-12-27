@@ -178,5 +178,6 @@ Contributions are welcome! To propose a change:
 
 ## License
 
-Distributed under the MIT License. 
-```
+## License
+Distributed under the MIT License. See [`LICENSE`](LICENSE) for more information.
+
