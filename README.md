@@ -8,7 +8,7 @@
 [![React](https://img.shields.io/badge/React-19-149eca?logo=react&logoColor=white)](https://react.dev/)
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-v4-38bdf8?logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
 [![Tauri](https://img.shields.io/badge/Tauri-Desktop_Overlay-24c8db?logo=tauri&logoColor=white)](https://tauri.app/)
-[![Deepgram](https://img.shields.io/badge/Deepgram-Live_STT-13ef93)](https://deepgram.com/)
+[![Deepgram](https://img.shields.io/badge/Deepgram-Live_STT-E042FF)](https://deepgram.com/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-emerald.svg)](LICENSE)
 
 </div>
